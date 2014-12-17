@@ -1,0 +1,1 @@
+    cat data/elcriptico/crucigrama8/crucigrama8.txt | grep '\d'
